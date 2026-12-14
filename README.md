@@ -47,32 +47,44 @@ Saat ini saya terus mengembangkan kemampuan teknis dan kreatif melalui perkuliah
 - Adobe After Effects
 - UI/UX Design
 
-## Proyek Pilihan
+---
 
-### 1. SITAMA Polines
-**Sistem Informasi Tugas Akhir dan Magang**
+## Beberapa Proyek & Kontribusi
 
-Aplikasi mobile untuk mendukung pengelolaan informasi tugas akhir dan magang mahasiswa Politeknik Negeri Semarang.
+Berikut beberapa proyek yang pernah saya kerjakan, baik secara individu maupun berkolaborasi dalam tim selama perkuliahan.
 
-**Teknologi:** Flutter, Laravel, MariaDB/MySQL.
+### Web & Mobile Application Development
 
-### 2. Sistem Kompensasi Polines
+**1. SITAMA Polines – Sistem Informasi Tugas Akhir dan Magang**
+- Mobile Application menggunakan Flutter.
+- Backend menggunakan Laravel.
+- [Repository Flutter](https://github.com/Akbarrama447/Sitama_Flutter)
+- [Repository Backend](https://github.com/Akbarrama447/sitama_backend)
 
-Pengembangan aplikasi berbasis web untuk mendukung pengelolaan sistem kompensasi mahasiswa.
+**2. Sistem Kompensasi Polines**
+- Pengembangan aplikasi web menggunakan React.js dan Next.js.
+- [Repository Sistem Kompensasi](https://github.com/Akbarrama447/nextJS_kompensasi_bebas_masalah)
 
-**Teknologi:** React.js, Next.js.
+### Other Projects
 
-### 3. PLC Berbasis ESP32 – IoT Project
+**3. Web Phishing ETH**
+- Proyek pengembangan web menggunakan Python dan teknologi pendukung.
 
-Proyek tugas akhir berupa perancangan PLC berbasis ESP32 yang terintegrasi dengan IoT untuk kendali dan monitoring mesin penetas telur ayam.
+**4. Diabetes Prediction Web Application**
+- Aplikasi prediksi diabetes menggunakan Python, Flask, dan Machine Learning.
+- [Repository Diabetes Prediction](https://github.com/farhannrabbanii/flask_farhan)
 
-**Teknologi:** ESP32, MQTT, Web Application.
+### IoT & Infrastructure
 
-### 4. Virtualization & Kubernetes Practice
+**5. PLC Berbasis ESP32 – IoT Project**
+- Perancangan PLC berbasis ESP32.
+- Komunikasi perangkat menggunakan MQTT.
+- Monitoring dan kendali berbasis web.
 
-Praktik perkuliahan terkait pengelolaan infrastruktur aplikasi, mulai dari virtualisasi, kontainerisasi, hingga orkestrasi container.
-
-**Teknologi:** Virtual Machine, Docker, Kubernetes, Ingress, Load Balancing.
+**6. Virtualization & Kubernetes Practice**
+- Praktik Virtual Machine dan Docker.
+- Kubernetes Workloads, Services, dan Ingress.
+- Routing Traffic dan Load Balancing.
 
 ## Penghargaan & Sertifikasi
 
