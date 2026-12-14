@@ -1,7 +1,7 @@
 # Halo, saya Farhan!
 
 ### Muhammad Farhan Rabbani
-Mahasiswa D3 Teknik Informatika – Politeknik Negeri Semarang
+Mahasiswa D3 Teknik Informatika - Politeknik Negeri Semarang
 
 Saya tertarik dengan dunia teknologi, khususnya **Computer Networking, Web & Application Development, dan Multimedia**. Saya senang mencoba hal baru, mengembangkan proyek, serta belajar bagaimana teknologi dapat dimanfaatkan untuk menyelesaikan berbagai permasalahan.
 
